@@ -1,0 +1,16 @@
+# IDE and build files
+.vscode/
+.claude/
+*.o
+*.elf
+*.hex
+*.bin
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arduino IDE build artifacts
+ButtonBox/build/
